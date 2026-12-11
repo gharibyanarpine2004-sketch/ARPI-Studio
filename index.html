@@ -398,14 +398,46 @@
       line-height: 1.65;
     }
 
-    .project-card .btn {
-      width: 100%;
-      font-size: 13px;
-      padding: 12px;
+    /* =========================================
+       7. WORK PRINCIPLES SECTION
+       ========================================= */
+    .principles-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .principle-card {
+      background: var(--bg-primary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 36px 28px;
+      text-align: center;
+      transition: var(--transition);
+    }
+
+    .principle-card:hover {
+      box-shadow: var(--shadow-hover);
+      border-color: var(--accent);
+      transform: translateY(-4px);
+    }
+
+    .principle-card h3 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 14px;
+      color: var(--text-primary);
+      letter-spacing: -0.01em;
+    }
+
+    .principle-card p {
+      color: var(--text-secondary);
+      font-size: 15px;
+      line-height: 1.65;
     }
 
     /* =========================================
-       7. PROCESS SECTION
+       8. PROCESS SECTION
        ========================================= */
     .process-grid {
       display: grid;
@@ -441,7 +473,7 @@
     }
 
     /* =========================================
-       8. CONTACT FORM SECTION
+       9. CONTACT FORM SECTION
        ========================================= */
     .contact-form-wrapper {
       max-width: 600px;
@@ -499,7 +531,7 @@
     }
 
     /* =========================================
-       9. FOOTER
+       10. FOOTER
        ========================================= */
     .footer {
       background-color: var(--text-primary);
@@ -533,7 +565,7 @@
     }
 
     /* =========================================
-       10. TOAST NOTIFICATION
+       11. TOAST NOTIFICATION
        ========================================= */
     .toast {
       position: fixed;
@@ -560,7 +592,7 @@
     }
 
     /* =========================================
-       11. SCROLL REVEAL ANIMATION
+       12. SCROLL REVEAL ANIMATION
        ========================================= */
     .reveal {
       opacity: 0;
@@ -574,7 +606,7 @@
     }
 
     /* =========================================
-       12. RESPONSIVE DESIGN
+       13. RESPONSIVE DESIGN
        ========================================= */
     @media (max-width: 768px) {
       .section {
@@ -628,7 +660,7 @@
   <header class="hero">
     <div class="container reveal">
       <div class="hero-image-wrapper">
-        <img src="https://cdn.shopify.com/s/files/1/0838/8041/1193/files/photo_5238099096269170885_y.jpg?v=1796661174" alt="Arpine Gharibyan" loading="lazy">
+        <img src="https://cdn.shopify.com/s/files/1/0838/8041/1193/files/photo_5238099096269170885_y.jpg?v=1796661174" alt="Arpine Gharibyan">
       </div>
       
       <div class="upwork-note" data-en="Note: Some of my works will be added on Upwork." data-hy="Նշում. Իմ աշխատանքների մի մասը կավելացվի Upwork-ում:">
@@ -695,14 +727,42 @@
     </div>
   </section>
 
+  <!-- Work Principles Section -->
+  <section class="section" id="principles">
+    <div class="container">
+      <h2 class="section-title reveal" data-en="My Work Principles" data-hy="Իմ աշխատանքային սկզբունքները">My Work Principles</h2>
+      <p class="section-subtitle reveal" data-en="Why clients trust me to build their digital presence." data-hy="Ինչու են հաճախորդները վստահում ինձ իրենց թվային ներկայությունը կառուցելու հարցում։">Why clients trust me to build their digital presence.</p>
+      
+      <div class="principles-grid">
+        <div class="principle-card reveal">
+          <h3 data-en="Precision & Clean Code" data-hy="Ճշգրտություն և մաքուր կոդ">Precision & Clean Code</h3>
+          <p data-en="Structured, bug-free implementation with attention to every detail." data-hy="Կառուցվածքային, սխալներից զերծ իրականացում՝ ուշադրություն դարձնելով յուրաքանչյուր մանրուքի։">Structured, bug-free implementation with attention to every detail.</p>
+        </div>
+        <div class="principle-card reveal">
+          <h3 data-en="Conversion-Focused Approach" data-hy="Կոնվերսիային միտված մոտեցում">Conversion-Focused Approach</h3>
+          <p data-en="Designed to turn visitors into customers and support store growth." data-hy="Նախագծված է այցելուներին հաճախորդների վերածելու և խանութի աճը խթանելու համար։">Designed to turn visitors into customers and support store growth.</p>
+        </div>
+        <div class="principle-card reveal">
+          <h3 data-en="Speed & Mobile-First Quality" data-hy="Արագություն և բջջային որակ">Speed & Mobile-First Quality</h3>
+          <p data-en="Fast performance and smooth experience across all screen sizes." data-hy="Արագ աշխատանք և հարթ փորձ բոլոր էկրանների չափսերի համար։">Fast performance and smooth experience across all screen sizes.</p>
+        </div>
+        <div class="principle-card reveal">
+          <h3 data-en="Clear Communication & Reliability" data-hy="Հստակ հաղորդակցություն և պատասխանատվություն">Clear Communication & Reliability</h3>
+          <p data-en="Transparent steps, clear timelines, and dependable delivery." data-hy="Թափանցիկ քայլեր, հստակ ժամկետներ և հուսալի իրականացում։">Transparent steps, clear timelines, and dependable delivery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Featured Projects Section -->
-  <section class="section" id="projects">
+  <section class="section section-bg" id="projects">
     <div class="container">
       <h2 class="section-title reveal" data-en="Selected Works" data-hy="Ընտրված աշխատանքներից մի քանիսը">Selected Works</h2>
-      <p class="section-subtitle reveal" data-en="A curated selection of my Shopify builds, custom landing pages, and hand-coded web projects." data-hy="Ստորև ներկայացված են իմ կողմից իրականացված Shopify խանութների, լենդինգ էջերի և վեբ նախագծերի ընտրված օրինակներ։">
-        A curated selection of my Shopify builds, custom landing pages, and hand-coded web projects.
-      </p>
       
+      <p class="section-subtitle reveal" style="color: var(--accent); font-weight: 500;" data-en="Note: Selected works and project previews will be attached to the portfolio soon." data-hy="Նշում․ Ընտրված աշխատանքներն ու նախագծերը շուտով կկցվեն պորտֆոլիոյին։">
+        Note: Selected works and project previews will be attached to the portfolio soon.
+      </p>
+
       <div class="filter-tabs reveal">
         <button class="filter-btn active" data-filter="all" data-en="All" data-hy="Բոլորը">All</button>
         <button class="filter-btn" data-filter="shopify" data-en="Shopify" data-hy="Shopify">Shopify</button>
@@ -723,7 +783,6 @@
              data-hy="Զրոյից ստեղծված սպորտային հագուստի առցանց խանութ՝ ապրանքների տեղադրմամբ, Product էջի դիզայնով, հարդկոդինգով գրված բլոկներով և հարմարավետ բջջային տարբերակով։">
             A full-scale sportswear e-commerce store built from scratch featuring product setup, custom product page styling, hardcoded performance sections, and responsive design.
           </p>
-          <a href="https://jirfg0nsfo39rze2-83880411193.shopifypreview.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-en="Preview Store" data-hy="Դիտել խանութը">Preview Store</a>
         </article>
 
         <!-- Project 2 -->
@@ -738,7 +797,6 @@
              data-hy="Մեկ պրոդուկտի ներկայացման համար նախագծված վաճառող լենդինգ էջ՝ հստակ տեսողական կառուցվածքով և արդյունավետ գործողության կոճակներով։">
             A focused single-product promotional landing page designed with clear visual hierarchy, persuasive storytelling blocks, and seamless call-to-action flows.
           </p>
-          <a href="#landing-1" class="btn btn-outline" data-en="View Landing Page" data-hy="Դիտել էջը">View Landing Page</a>
         </article>
 
         <!-- Project 3 -->
@@ -753,7 +811,6 @@
              data-hy="Անհատական դիզայնով և կոդային բլոկներով հավաքված լենդինգ էջ՝ արագ բեռնմամբ և բոլոր էկրաններին կատարյալ համապատասխանությամբ։">
             A bespoke landing experience combining custom-styled sections, interactive layout elements, and fast load performance across all devices.
           </p>
-          <a href="#landing-2" class="btn btn-outline" data-en="View Landing Page" data-hy="Դիտել էջը">View Landing Page</a>
         </article>
 
         <!-- Project 4 -->
@@ -768,14 +825,13 @@
              data-hy="Առանց պատրաստի շաբլոնների՝ զրոյից ձեռքով գրված վեբ կայք՝ մաքուր HTML/CSS կառուցվածքով և հրապարակված GitHub-ի միջոցով։">
             A hand-coded website built from the ground up without templates, demonstrating clean semantic markup, custom CSS Grid/Flexbox layouts, and version-controlled deployment.
           </p>
-          <!-- Button intentionally removed as requested -->
         </article>
       </div>
     </div>
   </section>
 
   <!-- Work Process Section -->
-  <section class="section section-bg" id="process">
+  <section class="section" id="process">
     <div class="container">
       <h2 class="section-title reveal" data-en="Work Process" data-hy="Աշխատանքային գործընթաց">Work Process</h2>
       <div class="process-grid">
@@ -800,7 +856,7 @@
   </section>
 
   <!-- Inquiry Form Section -->
-  <section class="section" id="contact">
+  <section class="section section-bg" id="contact">
     <div class="container">
       <h2 class="section-title reveal" data-en="Let’s Build Something Exceptional" data-hy="Ստեղծենք որակյալ և արդյունավետ նախագիծ">Let’s Build Something Exceptional</h2>
       <p class="section-subtitle reveal" data-en="Send a brief overview of your project requirements below." data-hy="Լրացրեք ձեր նախագծի մանրամասները ստորև բերված դաշտերում։">
@@ -808,13 +864,10 @@
       </p>
 
       <div class="contact-form-wrapper reveal">
-        <!-- 
-          FORMSPREE INTEGRATION NOTE:
-          To make this form functional, replace the action URL below with your Formspree endpoint.
-          Example: action="https://formspree.io/f/YOUR_FORM_ID"
-          Then remove the 'e.preventDefault()' in the JavaScript below, or handle it via AJAX.
-        -->
-        <form id="contact-form" action="#" method="POST">
+        <form id="contact-form" action="https://formsubmit.co/ajax/gharibyan_arpine@mail.ru" method="POST">
+          <input type="hidden" name="_subject" value="New Portfolio Inquiry">
+          <input type="hidden" name="_captcha" value="false">
+          
           <div class="form-group">
             <label for="name" data-en="Name" data-hy="Անուն">Name</label>
             <input type="text" id="name" name="name" required 
@@ -956,24 +1009,40 @@
     revealElements.forEach(el => revealObserver.observe(el));
 
     // =========================================
-    // 4. FORM HANDLING & TOAST
+    // 4. FORM HANDLING & TOAST (FormSubmit AJAX)
     // =========================================
     const contactForm = document.getElementById('contact-form');
     const toast = document.getElementById('toast');
 
     contactForm.addEventListener('submit', function(e) {
-      // NOTE: If using Formspree, remove e.preventDefault() 
-      // and let the form submit natively, or handle via fetch/AJAX.
       e.preventDefault();
+      const formData = new FormData(contactForm);
+      const data = Object.fromEntries(formData);
 
-      toast.classList.add('show');
-      contactForm.reset();
-
-      setTimeout(() => {
-        toast.classList.remove('show');
-      }, 4000);
+      fetch(contactForm.action, {
+        method: "POST",
+        headers: { 
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify(data)
+      })
+      .then(response => {
+        if (response.ok) {
+          toast.classList.add('show');
+          contactForm.reset();
+          setTimeout(() => {
+            toast.classList.remove('show');
+          }, 4000);
+        } else {
+          throw new Error('Network response was not ok');
+        }
+      })
+      .catch(error => {
+        console.error('Error:', error);
+        alert('There was an error sending your message. Please try again or email directly.');
+      });
     });
   </script>
 </body>
 </html>
-
